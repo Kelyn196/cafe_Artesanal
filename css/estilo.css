@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f3ede7;
+    color: #3e2723;
+}
+
+.header {
+    background-color: #4e342e;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.Bienvenida {
+    background-color: #f3ede7;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.bienvenida_cafe h2 {
+    font-size: 1.8rem;
+    color: #4e342e;
+    margin-bottom: 1rem;
+}
+
+.bienvenida_cafe p {
+    font-size: 1rem;
+    text-align: justify;
+    color: #3e2723;
+    line-height: 1.6;
+    margin-bottom: 1rem;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    
+}
+
+[class^="col"] {
+    padding: 0.5rem 0;
+    flex-grow: 0;
+    flex-shrink: 0;
+}
+
+
+.product {
+    background-color: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+}
+
+.product img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.product h3 {
+    font-size: 1.1rem;
+    margin: 0.7rem 0 0.3rem;
+}
+
+.precio {
+    font-size: 1rem;
+    font-weight: bold;
+    color: #6d4c41;
+    margin-bottom: 0.8rem;
+}
+
+
+.col-12 {
+    flex: 0 0 100%;
+}
+button {
+    padding: 0.5rem 1.5rem;
+    background-color: #6d4c41;
+    color: white;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 2rem;
+    margin-top: 0.5rem;
+}
+
+@media (min-width: 600px) {
+    .col-m-6 { flex-basis: calc(100% / 12 * 6); }
+    .product img { height: 200px; }
+}
+
+
+@media (min-width: 1024px) {
+    .col-l-4 { flex-basis: calc(100% / 12 * 4); }
+    .product img { height: 220px; }
+}
+
+.footer {
+    background-color: #4e342e;
+    color: #ffffff;
+    text-align: center;
+    padding: 1rem;
+}
